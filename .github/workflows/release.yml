@@ -81,6 +81,7 @@ jobs:
 
       - uses: actions/upload-artifact@v4
         with:
+          retention-days: 2
           name: scalio-linux
           path: |
             dist/scalio_*_amd64.deb
@@ -156,6 +157,7 @@ jobs:
 
       - uses: actions/upload-artifact@v4
         with:
+          retention-days: 2
           name: scalio-macos-unsigned
           path: |
             dist/Scalio-*-macos.dmg
