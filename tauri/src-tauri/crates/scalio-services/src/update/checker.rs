@@ -222,7 +222,7 @@ mod tests {
         assert_eq!(status.can_install, cfg!(windows));
         assert_eq!(status.notes.as_deref(), Some("Bug fixes."));
         let shown = serde_json::to_value(&status).unwrap();
-        assert!(shown["canInstall"] == true && shown["downloadUrl"].is_string() && shown["checkFailed"] == false);
+        assert!(shown["canInstall"] == cfg!(windows) && shown["downloadUrl"].is_string() && shown["checkFailed"] == false);
     }
 
     #[test]
