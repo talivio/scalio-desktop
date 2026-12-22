@@ -1,0 +1,13 @@
+/* The app's own font files (SIL OFL 1.1, assets/fonts/LICENSES.md): every weight the screens use is a real face,
+   so nothing is faux-bolded. Body Inter 400, labels and buttons 500–600, headings Outfit 600–700. */
+
+@font-face { font-family: Inter; font-weight: 400; font-style: normal; font-display: swap; src: url('../assets/fonts/Inter-400.ttf') format('truetype'); }
+@font-face { font-family: Inter; font-weight: 500; font-style: normal; font-display: swap; src: url('../assets/fonts/Inter-500.ttf') format('truetype'); }
+@font-face { font-family: Inter; font-weight: 600; font-style: normal; font-display: swap; src: url('../assets/fonts/Inter-600.ttf') format('truetype'); }
+@font-face { font-family: Inter; font-weight: 700; font-style: normal; font-display: swap; src: url('../assets/fonts/Inter-700.ttf') format('truetype'); }
+@font-face { font-family: Outfit; font-weight: 600; font-style: normal; font-display: swap; src: url('../assets/fonts/Outfit-600.ttf') format('truetype'); }
+@font-face { font-family: Outfit; font-weight: 700; font-style: normal; font-display: swap; src: url('../assets/fonts/Outfit-700.ttf') format('truetype'); }
+@font-face { font-family: Outfit; font-weight: 800; font-style: normal; font-display: swap; src: url('../assets/fonts/Outfit-800.ttf') format('truetype'); }
+@font-face { font-family: 'JetBrains Mono'; font-weight: 400; font-style: normal; font-display: swap; src: url('../assets/fonts/JetBrainsMono-400.ttf') format('truetype'); }
+
+html { font-synthesis-weight: none; }

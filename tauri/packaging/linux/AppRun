@@ -1,0 +1,4 @@
+#!/bin/sh
+# AppImage entry: the app is in usr/lib/scalio with its engine folder beside it.
+here="$(dirname "$(readlink -f "$0")")"
+exec "$here/usr/lib/scalio/Scalio" "$@"

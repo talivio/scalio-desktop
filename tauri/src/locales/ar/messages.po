@@ -1,0 +1,308 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=utf-8\n"
+"Language: ar\n"
+
+#. js-lingui-explicit-id
+msgid "{n, plural, one {# file was left out: it is not an image Scalio can read.} other {# files were left out: they are not images Scalio can read.}}"
+msgstr "{n, plural, zero {لم يُستبعد أي ملف (#).} one {استُبعد ملف واحد (#): ليس صورة يستطيع Scalio قراءتها.} two {استُبعد ملفان (#): ليسا صورتين يستطيع Scalio قراءتهما.} few {استُبعدت # ملفات: ليست صورًا يستطيع Scalio قراءتها.} many {استُبعد # ملفًا: ليست صورًا يستطيع Scalio قراءتها.} other {استُبعد # ملف: ليست صورًا يستطيع Scalio قراءتها.}}"
+
+#. js-lingui-explicit-id
+msgid "Some folders have no images directly inside."
+msgstr "بعض المجلدات لا تحتوي على صور بداخلها مباشرة."
+
+#. js-lingui-explicit-id
+msgid "This folder has no images directly inside."
+msgstr "لا يحتوي هذا المجلد على صور بداخله مباشرة."
+
+#. js-lingui-explicit-id
+msgid "Images are still being enlarged. Install the update when they are done."
+msgstr "لا يزال تكبير الصور جاريًا. ثبّت التحديث عند انتهائه."
+
+#. js-lingui-explicit-id
+msgid "Close Scalio?"
+msgstr "هل تريد إغلاق Scalio؟"
+
+#. js-lingui-explicit-id
+msgid "Images are still being enlarged. The ones that are not done yet will be cancelled."
+msgstr "لا يزال تكبير الصور جاريًا. سيُلغى ما لم يكتمل منها."
+
+#. js-lingui-explicit-id
+msgid "Close Scalio"
+msgstr "إغلاق Scalio"
+
+#. js-lingui-explicit-id
+msgid "Images"
+msgstr "الصور"
+
+#. js-lingui-explicit-id
+msgid "File"
+msgstr "ملف"
+
+#. js-lingui-explicit-id
+msgid "Choose Images…"
+msgstr "اختيار صور…"
+
+#. js-lingui-explicit-id
+msgid "Choose Folder…"
+msgstr "اختيار مجلد…"
+
+#. js-lingui-explicit-id
+msgid "Enlarge"
+msgstr "تكبير"
+
+#. js-lingui-explicit-id
+msgid "Exit"
+msgstr "خروج"
+
+#. js-lingui-explicit-id
+msgid "Create Support Bundle"
+msgstr "إنشاء حزمة الدعم"
+
+#. js-lingui-explicit-id
+msgid "The support bundle was created. Its folder is open."
+msgstr "أُنشئت حزمة الدعم. مجلدها مفتوح."
+
+#. js-lingui-explicit-id
+msgid "Open Log Folder"
+msgstr "فتح مجلد السجلات"
+
+#. js-lingui-explicit-id
+msgid "Enlarges photos and drawings on your own computer, free and without an account."
+msgstr "يكبّر الصور والرسومات على حاسوبك، مجانًا ودون حساب."
+
+#. js-lingui-explicit-id
+msgid "Close"
+msgstr "إغلاق"
+
+#. js-lingui-explicit-id
+msgid "Try again"
+msgstr "حاول مجدداً"
+
+#. js-lingui-explicit-id
+msgid "Scalio is still working on something else. Wait until it finishes, then try again."
+msgstr "لا يزال Scalio يعمل على أمر آخر. انتظر حتى ينتهي ثم حاول مجدداً."
+
+#. js-lingui-explicit-id
+msgid "Parts of Scalio are missing on this computer. Install Scalio again."
+msgstr "بعض أجزاء Scalio مفقودة على هذا الحاسوب. ثبّت Scalio من جديد."
+
+#. js-lingui-explicit-id
+msgid "No graphics card that Scalio can use was found. Update the graphics driver, then try again."
+msgstr "لم يُعثر على بطاقة رسومات يستطيع Scalio استخدامها. حدّث برنامج تشغيل الرسومات ثم حاول مجدداً."
+
+#. js-lingui-explicit-id
+msgid "The graphics card ran out of memory. Choose a smaller size, or close other programs that use it."
+msgstr "نفدت ذاكرة بطاقة الرسومات. اختر حجمًا أصغر أو أغلق البرامج الأخرى التي تستخدمها."
+
+#. js-lingui-explicit-id
+msgid "The image could not be enlarged. The app log has the details."
+msgstr "تعذّر تكبير الصورة. التفاصيل في سجل التطبيق."
+
+#. js-lingui-explicit-id
+msgid "The image is no longer there. It was moved, renamed or deleted."
+msgstr "لم تعد الصورة موجودة هناك. ربما نُقلت أو أُعيدت تسميتها أو حُذفت."
+
+#. js-lingui-explicit-id
+msgid "This file cannot be read as an image. It may be damaged."
+msgstr "لا يمكن قراءة هذا الملف كصورة. ربما يكون تالفًا."
+
+#. js-lingui-explicit-id
+msgid "The result would be too large for this format. Choose a smaller size or PNG."
+msgstr "ستكون النتيجة أكبر مما يسمح به هذا التنسيق. اختر حجمًا أصغر أو PNG."
+
+#. js-lingui-explicit-id
+msgid "The result could not be saved next to the original. Check the free space and whether you may write there."
+msgstr "تعذّر حفظ النتيجة بجانب الملف الأصلي. تحقق من المساحة الفارغة ومن أن لديك إذن الكتابة هناك."
+
+#. js-lingui-explicit-id
+msgid "These settings do not work. Check the size and the quality."
+msgstr "هذه الإعدادات لا تصلح. تحقق من الحجم والجودة."
+
+#. js-lingui-explicit-id
+msgid "No connection to Talivio. Check your internet connection and try again."
+msgstr "لا يوجد اتصال بـ Talivio. تحقق من اتصالك بالإنترنت وحاول مجدداً."
+
+#. js-lingui-explicit-id
+msgid "Scalio could not save its data on this computer. Check the free space and try again."
+msgstr "تعذّر على Scalio حفظ بياناته على هذا الحاسوب. تحقق من المساحة الفارغة وحاول مجدداً."
+
+#. js-lingui-explicit-id
+msgid "Something went wrong. Try again, and report it if it keeps happening."
+msgstr "حدث خطأ ما. حاول مجدداً، وأبلغ عنه إذا تكرر."
+
+#. js-lingui-explicit-id
+msgid "App and system version"
+msgstr "إصدار التطبيق والنظام"
+
+#. js-lingui-explicit-id
+msgid "Recent app log"
+msgstr "سجل التطبيق الأخير"
+
+#. js-lingui-explicit-id
+msgid "Before"
+msgstr "قبل"
+
+#. js-lingui-explicit-id
+msgid "After"
+msgstr "بعد"
+
+#. js-lingui-explicit-id
+msgid "How much of the original is shown"
+msgstr "مقدار ما يظهر من الأصل"
+
+#. js-lingui-explicit-id
+msgid "View"
+msgstr "عرض"
+
+#. js-lingui-explicit-id
+msgid "Whole image"
+msgstr "الصورة كاملة"
+
+#. js-lingui-explicit-id
+msgid "Detail"
+msgstr "التفاصيل"
+
+#. js-lingui-explicit-id
+msgid "Show in folder"
+msgstr "إظهار في المجلد"
+
+#. js-lingui-explicit-id
+msgid "Waiting"
+msgstr "قيد الانتظار"
+
+#. js-lingui-explicit-id
+msgid "Enlarging…"
+msgstr "جارٍ التكبير…"
+
+#. js-lingui-explicit-id
+msgid "Done"
+msgstr "تم"
+
+#. js-lingui-explicit-id
+msgid "Cancelled"
+msgstr "أُلغي"
+
+#. js-lingui-explicit-id
+msgid "Compare"
+msgstr "مقارنة"
+
+#. js-lingui-explicit-id
+msgid "Cancel {name}"
+msgstr "إلغاء {name}"
+
+#. js-lingui-explicit-id
+msgid "Queue"
+msgstr "قائمة الانتظار"
+
+#. js-lingui-explicit-id
+msgid "Cancel all"
+msgstr "إلغاء الكل"
+
+#. js-lingui-explicit-id
+msgid "Clear finished"
+msgstr "مسح المنتهية"
+
+#. js-lingui-explicit-id
+msgid "Settings for the next images"
+msgstr "إعدادات الصور التالية"
+
+#. js-lingui-explicit-id
+msgid "Kind of image"
+msgstr "نوع الصورة"
+
+#. js-lingui-explicit-id
+msgid "Photo"
+msgstr "صورة فوتوغرافية"
+
+#. js-lingui-explicit-id
+msgid "Drawing or logo"
+msgstr "رسم أو شعار"
+
+#. js-lingui-explicit-id
+msgid "Size"
+msgstr "الحجم"
+
+#. js-lingui-explicit-id
+msgid "Scale"
+msgstr "المعامل"
+
+#. js-lingui-explicit-id
+msgid "Width"
+msgstr "العرض"
+
+#. js-lingui-explicit-id
+msgid "Web sizes"
+msgstr "مقاسات الويب"
+
+#. js-lingui-explicit-id
+msgid "Width in pixels"
+msgstr "العرض بالبكسل"
+
+#. js-lingui-explicit-id
+msgid "pixels wide"
+msgstr "بكسل عرضًا"
+
+#. js-lingui-explicit-id
+msgid "Hero image"
+msgstr "صورة رئيسية"
+
+#. js-lingui-explicit-id
+msgid "Card"
+msgstr "بطاقة"
+
+#. js-lingui-explicit-id
+msgid "The image is cut around its centre to fit this shape."
+msgstr "تُقص الصورة حول مركزها لتلائم هذا الشكل."
+
+#. js-lingui-explicit-id
+msgid "Save as"
+msgstr "الحفظ بتنسيق"
+
+#. js-lingui-explicit-id
+msgid "Quality"
+msgstr "الجودة"
+
+#. js-lingui-explicit-id
+msgid "Enlarge {n, plural, one {# image} other {# images}}"
+msgstr "{n, plural, zero {تكبير # صورة} one {تكبير صورة واحدة (#)} two {تكبير صورتين (#)} few {تكبير # صور} many {تكبير # صورة} other {تكبير # صورة}}"
+
+#. js-lingui-explicit-id
+msgid "Enlarge image"
+msgstr "تكبير الصورة"
+
+#. js-lingui-explicit-id
+msgid "Results are saved next to the originals. The originals are never changed."
+msgstr "تُحفظ النتائج بجانب الملفات الأصلية. الملفات الأصلية لا تتغير أبدًا."
+
+#. js-lingui-explicit-id
+msgid "becomes {size}"
+msgstr "سيصبح {size}"
+
+#. js-lingui-explicit-id
+msgid "Remove {name}"
+msgstr "إزالة {name}"
+
+#. js-lingui-explicit-id
+msgid "Choose images…"
+msgstr "اختيار صور…"
+
+#. js-lingui-explicit-id
+msgid "Choose a folder…"
+msgstr "اختيار مجلد…"
+
+#. js-lingui-explicit-id
+msgid "Drop images or a folder here"
+msgstr "أفلت الصور أو مجلدًا هنا"
+
+#. js-lingui-explicit-id
+msgid "JPEG, PNG, WebP, TIFF and BMP. Everything stays on this computer."
+msgstr "JPEG وPNG وWebP وTIFF وBMP. كل شيء يبقى على هذا الحاسوب."
+
+#. js-lingui-explicit-id
+msgid "{n, plural, one {# image chosen} other {# images chosen}}"
+msgstr "{n, plural, zero {لم تُختر أي صورة (#)} one {اختيرت صورة واحدة (#)} two {اختيرت صورتان (#)} few {اختيرت # صور} many {اختيرت # صورة} other {اختيرت # صورة}}"
+
+#. js-lingui-explicit-id
+msgid "Remove all"
+msgstr "إزالة الكل"

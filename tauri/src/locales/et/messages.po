@@ -1,0 +1,308 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=utf-8\n"
+"Language: et\n"
+
+#. js-lingui-explicit-id
+msgid "{n, plural, one {# file was left out: it is not an image Scalio can read.} other {# files were left out: they are not images Scalio can read.}}"
+msgstr "{n, plural, one {# fail jäeti välja: see pole pilt, mida Scalio suudab lugeda.} other {# faili jäeti välja: need pole pildid, mida Scalio suudab lugeda.}}"
+
+#. js-lingui-explicit-id
+msgid "Some folders have no images directly inside."
+msgstr "Mõnes kaustas pole otse selle sees ühtegi pilti."
+
+#. js-lingui-explicit-id
+msgid "This folder has no images directly inside."
+msgstr "Selles kaustas pole otse selle sees ühtegi pilti."
+
+#. js-lingui-explicit-id
+msgid "Images are still being enlarged. Install the update when they are done."
+msgstr "Pilte alles suurendatakse. Paigalda uuendus, kui see on valmis."
+
+#. js-lingui-explicit-id
+msgid "Close Scalio?"
+msgstr "Kas sulgeda Scalio?"
+
+#. js-lingui-explicit-id
+msgid "Images are still being enlarged. The ones that are not done yet will be cancelled."
+msgstr "Pilte alles suurendatakse. Lõpetamata pildid tühistatakse."
+
+#. js-lingui-explicit-id
+msgid "Close Scalio"
+msgstr "Sulge Scalio"
+
+#. js-lingui-explicit-id
+msgid "Images"
+msgstr "Pildid"
+
+#. js-lingui-explicit-id
+msgid "File"
+msgstr "Fail"
+
+#. js-lingui-explicit-id
+msgid "Choose Images…"
+msgstr "Vali pildid…"
+
+#. js-lingui-explicit-id
+msgid "Choose Folder…"
+msgstr "Vali kaust…"
+
+#. js-lingui-explicit-id
+msgid "Enlarge"
+msgstr "Suurenda"
+
+#. js-lingui-explicit-id
+msgid "Exit"
+msgstr "Välju"
+
+#. js-lingui-explicit-id
+msgid "Create Support Bundle"
+msgstr "Loo tugipakett"
+
+#. js-lingui-explicit-id
+msgid "The support bundle was created. Its folder is open."
+msgstr "Tugipakett on loodud. Selle kaust on avatud."
+
+#. js-lingui-explicit-id
+msgid "Open Log Folder"
+msgstr "Ava logikaust"
+
+#. js-lingui-explicit-id
+msgid "Enlarges photos and drawings on your own computer, free and without an account."
+msgstr "Suurendab fotosid ja joonistusi sinu enda arvutis, tasuta ja ilma kontota."
+
+#. js-lingui-explicit-id
+msgid "Close"
+msgstr "Sulge"
+
+#. js-lingui-explicit-id
+msgid "Try again"
+msgstr "Proovi uuesti"
+
+#. js-lingui-explicit-id
+msgid "Scalio is still working on something else. Wait until it finishes, then try again."
+msgstr "Scalio tegeleb veel millegi muuga. Oota, kuni see lõpeb, ja proovi siis uuesti."
+
+#. js-lingui-explicit-id
+msgid "Parts of Scalio are missing on this computer. Install Scalio again."
+msgstr "Osa Scalio komponente on sellest arvutist puudu. Paigalda Scalio uuesti."
+
+#. js-lingui-explicit-id
+msgid "No graphics card that Scalio can use was found. Update the graphics driver, then try again."
+msgstr "Ei leitud ühtegi graafikakaarti, mida Scalio saaks kasutada. Uuenda graafikadraiverit ja proovi uuesti."
+
+#. js-lingui-explicit-id
+msgid "The graphics card ran out of memory. Choose a smaller size, or close other programs that use it."
+msgstr "Graafikakaardi mälu sai täis. Vali väiksem suurus või sulge teised seda kasutavad programmid."
+
+#. js-lingui-explicit-id
+msgid "The image could not be enlarged. The app log has the details."
+msgstr "Pilti ei õnnestunud suurendada. Üksikasjad on rakenduse logis."
+
+#. js-lingui-explicit-id
+msgid "The image is no longer there. It was moved, renamed or deleted."
+msgstr "Pilti pole enam seal. See on teisaldatud, ümber nimetatud või kustutatud."
+
+#. js-lingui-explicit-id
+msgid "This file cannot be read as an image. It may be damaged."
+msgstr "Seda faili ei saa pildina lugeda. See võib olla rikutud."
+
+#. js-lingui-explicit-id
+msgid "The result would be too large for this format. Choose a smaller size or PNG."
+msgstr "Tulemus oleks selle vormingu jaoks liiga suur. Vali väiksem suurus või PNG."
+
+#. js-lingui-explicit-id
+msgid "The result could not be saved next to the original. Check the free space and whether you may write there."
+msgstr "Tulemust ei saanud originaali kõrvale salvestada. Kontrolli vaba ruumi ja seda, kas tohid sinna kirjutada."
+
+#. js-lingui-explicit-id
+msgid "These settings do not work. Check the size and the quality."
+msgstr "Need seaded ei sobi. Kontrolli suurust ja kvaliteeti."
+
+#. js-lingui-explicit-id
+msgid "No connection to Talivio. Check your internet connection and try again."
+msgstr "Talivioga ei saa ühendust. Kontrolli internetiühendust ja proovi uuesti."
+
+#. js-lingui-explicit-id
+msgid "Scalio could not save its data on this computer. Check the free space and try again."
+msgstr "Scalio ei saanud oma andmeid sellesse arvutisse salvestada. Kontrolli vaba ruumi ja proovi uuesti."
+
+#. js-lingui-explicit-id
+msgid "Something went wrong. Try again, and report it if it keeps happening."
+msgstr "Midagi läks valesti. Proovi uuesti ja teata sellest, kui see kordub."
+
+#. js-lingui-explicit-id
+msgid "App and system version"
+msgstr "Rakenduse ja süsteemi versioon"
+
+#. js-lingui-explicit-id
+msgid "Recent app log"
+msgstr "Rakenduse hiljutine logi"
+
+#. js-lingui-explicit-id
+msgid "Before"
+msgstr "Enne"
+
+#. js-lingui-explicit-id
+msgid "After"
+msgstr "Pärast"
+
+#. js-lingui-explicit-id
+msgid "How much of the original is shown"
+msgstr "Kui suur osa originaalist on näha"
+
+#. js-lingui-explicit-id
+msgid "View"
+msgstr "Vaade"
+
+#. js-lingui-explicit-id
+msgid "Whole image"
+msgstr "Kogu pilt"
+
+#. js-lingui-explicit-id
+msgid "Detail"
+msgstr "Detail"
+
+#. js-lingui-explicit-id
+msgid "Show in folder"
+msgstr "Näita kaustas"
+
+#. js-lingui-explicit-id
+msgid "Waiting"
+msgstr "Ootel"
+
+#. js-lingui-explicit-id
+msgid "Enlarging…"
+msgstr "Suurendamine…"
+
+#. js-lingui-explicit-id
+msgid "Done"
+msgstr "Valmis"
+
+#. js-lingui-explicit-id
+msgid "Cancelled"
+msgstr "Tühistatud"
+
+#. js-lingui-explicit-id
+msgid "Compare"
+msgstr "Võrdle"
+
+#. js-lingui-explicit-id
+msgid "Cancel {name}"
+msgstr "Loobu: {name}"
+
+#. js-lingui-explicit-id
+msgid "Queue"
+msgstr "Järjekord"
+
+#. js-lingui-explicit-id
+msgid "Cancel all"
+msgstr "Loobu kõigist"
+
+#. js-lingui-explicit-id
+msgid "Clear finished"
+msgstr "Eemalda lõpetatud"
+
+#. js-lingui-explicit-id
+msgid "Settings for the next images"
+msgstr "Järgmiste piltide seaded"
+
+#. js-lingui-explicit-id
+msgid "Kind of image"
+msgstr "Pildi liik"
+
+#. js-lingui-explicit-id
+msgid "Photo"
+msgstr "Foto"
+
+#. js-lingui-explicit-id
+msgid "Drawing or logo"
+msgstr "Joonistus või logo"
+
+#. js-lingui-explicit-id
+msgid "Size"
+msgstr "Suurus"
+
+#. js-lingui-explicit-id
+msgid "Scale"
+msgstr "Kordaja"
+
+#. js-lingui-explicit-id
+msgid "Width"
+msgstr "Laius"
+
+#. js-lingui-explicit-id
+msgid "Web sizes"
+msgstr "Veebisuurused"
+
+#. js-lingui-explicit-id
+msgid "Width in pixels"
+msgstr "Laius pikslites"
+
+#. js-lingui-explicit-id
+msgid "pixels wide"
+msgstr "pikslit lai"
+
+#. js-lingui-explicit-id
+msgid "Hero image"
+msgstr "Päisepilt"
+
+#. js-lingui-explicit-id
+msgid "Card"
+msgstr "Kaart"
+
+#. js-lingui-explicit-id
+msgid "The image is cut around its centre to fit this shape."
+msgstr "Pilt lõigatakse selle kuju järgi keskkoha ümbert."
+
+#. js-lingui-explicit-id
+msgid "Save as"
+msgstr "Salvestusvorming"
+
+#. js-lingui-explicit-id
+msgid "Quality"
+msgstr "Kvaliteet"
+
+#. js-lingui-explicit-id
+msgid "Enlarge {n, plural, one {# image} other {# images}}"
+msgstr "{n, plural, one {Suurenda # pilt} other {Suurenda # pilti}}"
+
+#. js-lingui-explicit-id
+msgid "Enlarge image"
+msgstr "Suurenda pilti"
+
+#. js-lingui-explicit-id
+msgid "Results are saved next to the originals. The originals are never changed."
+msgstr "Tulemused salvestatakse originaalide kõrvale. Originaale ei muudeta kunagi."
+
+#. js-lingui-explicit-id
+msgid "becomes {size}"
+msgstr "uus suurus {size}"
+
+#. js-lingui-explicit-id
+msgid "Remove {name}"
+msgstr "Eemalda {name}"
+
+#. js-lingui-explicit-id
+msgid "Choose images…"
+msgstr "Vali pildid…"
+
+#. js-lingui-explicit-id
+msgid "Choose a folder…"
+msgstr "Vali kaust…"
+
+#. js-lingui-explicit-id
+msgid "Drop images or a folder here"
+msgstr "Lohista pildid või kaust siia"
+
+#. js-lingui-explicit-id
+msgid "JPEG, PNG, WebP, TIFF and BMP. Everything stays on this computer."
+msgstr "JPEG, PNG, WebP, TIFF ja BMP. Kõik jääb sellesse arvutisse."
+
+#. js-lingui-explicit-id
+msgid "{n, plural, one {# image chosen} other {# images chosen}}"
+msgstr "{n, plural, one {# pilt valitud} other {# pilti valitud}}"
+
+#. js-lingui-explicit-id
+msgid "Remove all"
+msgstr "Eemalda kõik"

@@ -1,0 +1,308 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=utf-8\n"
+"Language: pl\n"
+
+#. js-lingui-explicit-id
+msgid "{n, plural, one {# file was left out: it is not an image Scalio can read.} other {# files were left out: they are not images Scalio can read.}}"
+msgstr "{n, plural, one {Pominięto # plik: nie jest to obraz, który Scalio potrafi odczytać.} few {Pominięto # pliki: nie są to obrazy, które Scalio potrafi odczytać.} many {Pominięto # plików: nie są to obrazy, które Scalio potrafi odczytać.} other {Pominięto # pliku: nie są to obrazy, które Scalio potrafi odczytać.}}"
+
+#. js-lingui-explicit-id
+msgid "Some folders have no images directly inside."
+msgstr "W niektórych folderach nie ma obrazów bezpośrednio w środku."
+
+#. js-lingui-explicit-id
+msgid "This folder has no images directly inside."
+msgstr "W tym folderze nie ma obrazów bezpośrednio w środku."
+
+#. js-lingui-explicit-id
+msgid "Images are still being enlarged. Install the update when they are done."
+msgstr "Obrazy są nadal powiększane. Zainstaluj aktualizację, gdy będą gotowe."
+
+#. js-lingui-explicit-id
+msgid "Close Scalio?"
+msgstr "Zamknąć Scalio?"
+
+#. js-lingui-explicit-id
+msgid "Images are still being enlarged. The ones that are not done yet will be cancelled."
+msgstr "Obrazy są nadal powiększane. Te niedokończone zostaną anulowane."
+
+#. js-lingui-explicit-id
+msgid "Close Scalio"
+msgstr "Zamknij Scalio"
+
+#. js-lingui-explicit-id
+msgid "Images"
+msgstr "Obrazy"
+
+#. js-lingui-explicit-id
+msgid "File"
+msgstr "Plik"
+
+#. js-lingui-explicit-id
+msgid "Choose Images…"
+msgstr "Wybierz obrazy…"
+
+#. js-lingui-explicit-id
+msgid "Choose Folder…"
+msgstr "Wybierz folder…"
+
+#. js-lingui-explicit-id
+msgid "Enlarge"
+msgstr "Powiększ"
+
+#. js-lingui-explicit-id
+msgid "Exit"
+msgstr "Zakończ"
+
+#. js-lingui-explicit-id
+msgid "Create Support Bundle"
+msgstr "Utwórz pakiet pomocy technicznej"
+
+#. js-lingui-explicit-id
+msgid "The support bundle was created. Its folder is open."
+msgstr "Utworzono pakiet pomocy technicznej. Jego folder jest otwarty."
+
+#. js-lingui-explicit-id
+msgid "Open Log Folder"
+msgstr "Otwórz folder dzienników"
+
+#. js-lingui-explicit-id
+msgid "Enlarges photos and drawings on your own computer, free and without an account."
+msgstr "Powiększa zdjęcia i rysunki na Twoim komputerze, za darmo i bez konta."
+
+#. js-lingui-explicit-id
+msgid "Close"
+msgstr "Zamknij"
+
+#. js-lingui-explicit-id
+msgid "Try again"
+msgstr "Spróbuj ponownie"
+
+#. js-lingui-explicit-id
+msgid "Scalio is still working on something else. Wait until it finishes, then try again."
+msgstr "Scalio nadal zajmuje się czymś innym. Poczekaj, aż skończy, i spróbuj ponownie."
+
+#. js-lingui-explicit-id
+msgid "Parts of Scalio are missing on this computer. Install Scalio again."
+msgstr "Na tym komputerze brakuje części Scalio. Zainstaluj Scalio ponownie."
+
+#. js-lingui-explicit-id
+msgid "No graphics card that Scalio can use was found. Update the graphics driver, then try again."
+msgstr "Nie znaleziono karty graficznej, której Scalio może użyć. Zaktualizuj sterownik karty graficznej i spróbuj ponownie."
+
+#. js-lingui-explicit-id
+msgid "The graphics card ran out of memory. Choose a smaller size, or close other programs that use it."
+msgstr "Zabrakło pamięci karty graficznej. Wybierz mniejszy rozmiar lub zamknij inne programy, które z niej korzystają."
+
+#. js-lingui-explicit-id
+msgid "The image could not be enlarged. The app log has the details."
+msgstr "Nie udało się powiększyć obrazu. Szczegóły są w dzienniku aplikacji."
+
+#. js-lingui-explicit-id
+msgid "The image is no longer there. It was moved, renamed or deleted."
+msgstr "Obrazu już tam nie ma. Został przeniesiony, przemianowany lub usunięty."
+
+#. js-lingui-explicit-id
+msgid "This file cannot be read as an image. It may be damaged."
+msgstr "Tego pliku nie można odczytać jako obrazu. Może być uszkodzony."
+
+#. js-lingui-explicit-id
+msgid "The result would be too large for this format. Choose a smaller size or PNG."
+msgstr "Wynik byłby zbyt duży dla tego formatu. Wybierz mniejszy rozmiar lub PNG."
+
+#. js-lingui-explicit-id
+msgid "The result could not be saved next to the original. Check the free space and whether you may write there."
+msgstr "Nie udało się zapisać wyniku obok oryginału. Sprawdź wolne miejsce i czy możesz tam zapisywać."
+
+#. js-lingui-explicit-id
+msgid "These settings do not work. Check the size and the quality."
+msgstr "Te ustawienia nie działają. Sprawdź rozmiar i jakość."
+
+#. js-lingui-explicit-id
+msgid "No connection to Talivio. Check your internet connection and try again."
+msgstr "Brak połączenia z Talivio. Sprawdź połączenie z internetem i spróbuj ponownie."
+
+#. js-lingui-explicit-id
+msgid "Scalio could not save its data on this computer. Check the free space and try again."
+msgstr "Scalio nie mógł zapisać swoich danych na tym komputerze. Sprawdź wolne miejsce i spróbuj ponownie."
+
+#. js-lingui-explicit-id
+msgid "Something went wrong. Try again, and report it if it keeps happening."
+msgstr "Coś poszło nie tak. Spróbuj ponownie i zgłoś to, jeśli będzie się powtarzać."
+
+#. js-lingui-explicit-id
+msgid "App and system version"
+msgstr "Wersja aplikacji i systemu"
+
+#. js-lingui-explicit-id
+msgid "Recent app log"
+msgstr "Ostatni dziennik aplikacji"
+
+#. js-lingui-explicit-id
+msgid "Before"
+msgstr "Przed"
+
+#. js-lingui-explicit-id
+msgid "After"
+msgstr "Po"
+
+#. js-lingui-explicit-id
+msgid "How much of the original is shown"
+msgstr "Jaka część oryginału jest widoczna"
+
+#. js-lingui-explicit-id
+msgid "View"
+msgstr "Widok"
+
+#. js-lingui-explicit-id
+msgid "Whole image"
+msgstr "Cały obraz"
+
+#. js-lingui-explicit-id
+msgid "Detail"
+msgstr "Szczegół"
+
+#. js-lingui-explicit-id
+msgid "Show in folder"
+msgstr "Pokaż w folderze"
+
+#. js-lingui-explicit-id
+msgid "Waiting"
+msgstr "Oczekuje"
+
+#. js-lingui-explicit-id
+msgid "Enlarging…"
+msgstr "Powiększanie…"
+
+#. js-lingui-explicit-id
+msgid "Done"
+msgstr "Gotowe"
+
+#. js-lingui-explicit-id
+msgid "Cancelled"
+msgstr "Anulowano"
+
+#. js-lingui-explicit-id
+msgid "Compare"
+msgstr "Porównaj"
+
+#. js-lingui-explicit-id
+msgid "Cancel {name}"
+msgstr "Anuluj {name}"
+
+#. js-lingui-explicit-id
+msgid "Queue"
+msgstr "Kolejka"
+
+#. js-lingui-explicit-id
+msgid "Cancel all"
+msgstr "Anuluj wszystko"
+
+#. js-lingui-explicit-id
+msgid "Clear finished"
+msgstr "Wyczyść ukończone"
+
+#. js-lingui-explicit-id
+msgid "Settings for the next images"
+msgstr "Ustawienia dla kolejnych obrazów"
+
+#. js-lingui-explicit-id
+msgid "Kind of image"
+msgstr "Rodzaj obrazu"
+
+#. js-lingui-explicit-id
+msgid "Photo"
+msgstr "Zdjęcie"
+
+#. js-lingui-explicit-id
+msgid "Drawing or logo"
+msgstr "Rysunek lub logo"
+
+#. js-lingui-explicit-id
+msgid "Size"
+msgstr "Rozmiar"
+
+#. js-lingui-explicit-id
+msgid "Scale"
+msgstr "Skala"
+
+#. js-lingui-explicit-id
+msgid "Width"
+msgstr "Szerokość"
+
+#. js-lingui-explicit-id
+msgid "Web sizes"
+msgstr "Rozmiary do sieci"
+
+#. js-lingui-explicit-id
+msgid "Width in pixels"
+msgstr "Szerokość w pikselach"
+
+#. js-lingui-explicit-id
+msgid "pixels wide"
+msgstr "pikseli szerokości"
+
+#. js-lingui-explicit-id
+msgid "Hero image"
+msgstr "Obraz główny"
+
+#. js-lingui-explicit-id
+msgid "Card"
+msgstr "Karta"
+
+#. js-lingui-explicit-id
+msgid "The image is cut around its centre to fit this shape."
+msgstr "Obraz jest przycinany wokół środka, aby pasował do tego kształtu."
+
+#. js-lingui-explicit-id
+msgid "Save as"
+msgstr "Zapisz jako"
+
+#. js-lingui-explicit-id
+msgid "Quality"
+msgstr "Jakość"
+
+#. js-lingui-explicit-id
+msgid "Enlarge {n, plural, one {# image} other {# images}}"
+msgstr "{n, plural, one {Powiększ # obraz} few {Powiększ # obrazy} many {Powiększ # obrazów} other {Powiększ # obrazu}}"
+
+#. js-lingui-explicit-id
+msgid "Enlarge image"
+msgstr "Powiększ obraz"
+
+#. js-lingui-explicit-id
+msgid "Results are saved next to the originals. The originals are never changed."
+msgstr "Wyniki są zapisywane obok oryginałów. Oryginały nigdy nie są zmieniane."
+
+#. js-lingui-explicit-id
+msgid "becomes {size}"
+msgstr "będzie {size}"
+
+#. js-lingui-explicit-id
+msgid "Remove {name}"
+msgstr "Usuń {name}"
+
+#. js-lingui-explicit-id
+msgid "Choose images…"
+msgstr "Wybierz obrazy…"
+
+#. js-lingui-explicit-id
+msgid "Choose a folder…"
+msgstr "Wybierz folder…"
+
+#. js-lingui-explicit-id
+msgid "Drop images or a folder here"
+msgstr "Upuść tutaj obrazy lub folder"
+
+#. js-lingui-explicit-id
+msgid "JPEG, PNG, WebP, TIFF and BMP. Everything stays on this computer."
+msgstr "JPEG, PNG, WebP, TIFF i BMP. Wszystko zostaje na tym komputerze."
+
+#. js-lingui-explicit-id
+msgid "{n, plural, one {# image chosen} other {# images chosen}}"
+msgstr "{n, plural, one {Wybrano # obraz} few {Wybrano # obrazy} many {Wybrano # obrazów} other {Wybrano # obrazu}}"
+
+#. js-lingui-explicit-id
+msgid "Remove all"
+msgstr "Usuń wszystko"

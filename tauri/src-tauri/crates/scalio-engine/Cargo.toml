@@ -1,0 +1,23 @@
+[package]
+name = "scalio-engine"
+version = "0.0.0"
+edition.workspace = true
+publish.workspace = true
+license.workspace = true
+
+[dependencies]
+fast_image_resize = { version = "5", features = ["image"] }
+image = { version = "0.25", default-features = false, features = ["bmp", "jpeg", "png", "tiff", "webp"] }
+serde = { version = "1", features = ["derive"] }
+thiserror = "2"
+# `image` only writes lossless WebP; the quality setting needs libwebp.
+webp = { version = "0.3", default-features = false }
+
+[dev-dependencies]
+serde_json = "1"
+tempfile = "3"
+
+[[bin]]
+name = "fake-engine"
+path = "fake-engine/main.rs"
+test = false

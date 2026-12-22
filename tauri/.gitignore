@@ -1,0 +1,10 @@
+node_modules/
+dist/
+/build/
+/engine/
+/vendor/
+src/locales/*/messages.js
+src/locales/pseudo/
+*.local
+src-tauri/gen/
+src-tauri/target/

@@ -1,0 +1,87 @@
+# The Tauri app in tauri/. Builds packages for a look; it signs, publishes and releases nothing.
+#
+# The packages need the Talivio shell kit, which is not part of this repository: the repository variable
+# DESKTOP_KIT_REPOSITORY names it and the secret DESKTOP_KIT_DEPLOY_KEY (read-only deploy key) opens it. Without them
+# only the "crates" job runs.
+name: Desktop
+
+on:
+  push:
+    branches: [tauri-port]
+    paths: ['tauri/**', 'tools/desktop/**', '.github/workflows/desktop.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  crates:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, ubuntu-22.04, macos-14]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: cargo test --locked -p scalio-engine -p scalio-services
+        working-directory: tauri/src-tauri
+
+  package:
+    needs: crates
+    if: vars.DESKTOP_KIT_REPOSITORY != ''
+    strategy:
+      fail-fast: false
+      matrix:
+        # Ubuntu 22.04: the oldest glibc the packages should start on.
+        os: [windows-latest, ubuntu-22.04, macos-14]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: ${{ vars.DESKTOP_KIT_REPOSITORY }}
+          ssh-key: ${{ secrets.DESKTOP_KIT_DEPLOY_KEY }}
+          path: kit
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Tests of the app crate need its libraries
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libwebkit2gtk-4.1-dev libgtk-3-dev librsvg2-dev libxdo-dev xvfb
+
+      - name: Build (Windows)
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          if (-not (Get-Command makensis -ErrorAction SilentlyContinue)) { choco install nsis -y --no-progress }
+          $env:TALIVIO_DESKTOP = "$PWD\kit"
+          $env:TALIVIO_BUILD_ROOT = "$env:RUNNER_TEMP\build"
+          ./tools/desktop/build.ps1 -Channel beta
+
+      - name: Build (macOS, Linux)
+        if: runner.os != 'Windows'
+        run: TALIVIO_DESKTOP="$PWD/kit" ./tools/desktop/build.sh --channel beta
+
+      - name: Self-test of the packages (Linux)
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get install -y ./dist/desktop/Scalio_*_x86_64.deb
+          xvfb-run -a scalio --selftest
+          chmod +x dist/desktop/Scalio_*_x86_64.AppImage
+          xvfb-run -a ./dist/desktop/Scalio_*_x86_64.AppImage --appimage-extract-and-run --selftest
+
+      - name: Self-test of the disk image (macOS)
+        if: runner.os == 'macOS'
+        run: |
+          hdiutil attach -quiet -mountpoint "$RUNNER_TEMP/scalio" dist/desktop/Scalio_*_universal.dmg
+          "$RUNNER_TEMP/scalio/Scalio.app/Contents/MacOS/Scalio" --selftest
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: scalio-${{ runner.os }}
+          retention-days: 2
+          path: |
+            dist/desktop/*
+            ${{ runner.temp }}/build/scalio/dist/*

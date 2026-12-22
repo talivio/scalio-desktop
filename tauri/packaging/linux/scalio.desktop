@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Scalio
+GenericName=Image Upscaler
+Comment=Enlarge photos and drawings on your own computer
+Exec=scalio
+Icon=scalio
+Terminal=false
+Categories=Graphics;Photography;
+StartupWMClass=Scalio

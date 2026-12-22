@@ -1,0 +1,457 @@
+/* Scalio on the shared shell. Colours come from the kit's semantic tokens only. */
+
+html,
+body,
+#root {
+  block-size: 100%;
+  margin: 0;
+}
+
+.sc-window {
+  display: flex;
+  flex-direction: column;
+  block-size: 100vh;
+  overflow: hidden;
+}
+.sc-mark-shield {
+  fill: var(--color-talivio-500);
+}
+.sc-mark-line {
+  fill: none;
+  stroke: #fff;
+  stroke-width: 20;
+  stroke-linecap: round;
+}
+[dir='rtl'] bdi {
+  text-align: right;
+}
+/* The kit's small text shares its class name with the window buttons. */
+.tv-dialog p.tv-caption {
+  display: block;
+  inline-size: auto;
+  block-size: auto;
+}
+.tv-dialog p.tv-caption:hover {
+  background: none;
+}
+.sc-title,
+.sc-section-title {
+  margin: 0;
+  font: 700 24px/32px var(--font-display);
+  text-wrap: balance;
+}
+.sc-notice {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  background: color-mix(in srgb, var(--sc-tone) 10%, var(--tv-card));
+  border-inline-start: 2px solid var(--sc-tone);
+  font: 400 14px/20px var(--font-sans);
+}
+.sc-notice > .tv-icon {
+  flex: none;
+  margin-block-start: 1px;
+  color: var(--sc-tone);
+}
+.sc-notice[data-tone='info'] {
+  --sc-tone: var(--t-primary);
+}
+.sc-notice[data-tone='success'] {
+  --sc-tone: var(--t-success);
+}
+.sc-notice[data-tone='warning'] {
+  --sc-tone: var(--t-warning);
+}
+.sc-notice[data-tone='danger'] {
+  --sc-tone: var(--t-danger);
+}
+.sc-notice-text {
+  flex: 1;
+  min-inline-size: 0;
+}
+/* ---- Work area ---- */
+
+.sc-work {
+  display: flex;
+  flex: 1;
+  min-block-size: 0;
+}
+.sc-main {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 20px;
+  min-inline-size: 0;
+  padding: 20px;
+  overflow-y: auto;
+  background: var(--tv-bg);
+}
+.sc-main > * {
+  flex: none;
+}
+.sc-section {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.sc-section-head,
+.sc-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.sc-section-head {
+  justify-content: space-between;
+  min-block-size: 30px;
+}
+.sc-section-title {
+  font: 600 15px/22px var(--font-sans);
+}
+.sc-main .tv-btn-secondary:not(:hover) {
+  background: var(--tv-card);
+}
+.sc-hint {
+  margin: 0;
+  color: var(--t-text-muted);
+  font: 400 13px/19px var(--font-sans);
+}
+.sc-num {
+  font-variant-numeric: tabular-nums;
+}
+.sc-name {
+  overflow: hidden;
+  font: 500 14px/20px var(--font-sans);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.sc-drop {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 16px;
+  padding: 14px 16px;
+  background: var(--tv-card);
+  transition: background var(--tv-fast) var(--tv-ease);
+}
+.sc-drop > .tv-icon {
+  flex: none;
+  color: var(--t-primary);
+}
+.sc-drop-text {
+  flex: 1 1 240px;
+}
+.sc-drop[data-empty] {
+  flex: 1;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+}
+.sc-drop[data-empty] .sc-drop-text {
+  flex: none;
+}
+.sc-drop[data-empty] .sc-hint {
+  margin-block-start: 6px;
+}
+.sc-work[data-dragging] .sc-drop {
+  background: color-mix(in srgb, var(--t-primary) 16%, var(--tv-card));
+}
+
+.sc-thumb {
+  display: grid;
+  flex: none;
+  place-items: center;
+  overflow: hidden;
+  background: var(--tv-well);
+  color: var(--t-text-muted);
+}
+.sc-thumb img {
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+}
+
+.sc-tiles,
+.sc-jobs {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.sc-tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(168px, 1fr));
+  gap: 12px;
+}
+/* Folders can hold thousands of images; what is out of view costs nothing. */
+.sc-tile {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-inline-size: 0;
+  padding-block-end: 10px;
+  background: var(--tv-card);
+  content-visibility: auto;
+  contain-intrinsic-size: auto 196px;
+}
+.sc-tile .sc-thumb {
+  block-size: 112px;
+  margin-block-end: 8px;
+}
+.sc-tile > :not(.sc-thumb, .sc-tile-remove) {
+  padding-inline: 10px;
+}
+.sc-tile-size,
+.sc-tile-result {
+  font: 400 12.5px/18px var(--font-sans);
+}
+.sc-tile-size {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  color: var(--t-text-muted);
+}
+.sc-tile-remove.sc-tile-remove {
+  position: absolute;
+  inset-block-start: 6px;
+  inset-inline-end: 6px;
+  background: var(--tv-card);
+}
+
+.sc-jobs {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.sc-job {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 12px 8px 8px;
+  background: var(--tv-card);
+  content-visibility: auto;
+  contain-intrinsic-size: auto 60px;
+}
+[dir='rtl'] .sc-job {
+  padding: 8px 8px 8px 12px;
+}
+.sc-job .sc-thumb {
+  inline-size: 58px;
+  block-size: 44px;
+}
+.sc-job-text {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 2px;
+  min-inline-size: 0;
+}
+.sc-job-status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--t-text-muted);
+  font: 400 13px/19px var(--font-sans);
+}
+.sc-job-status .tv-icon {
+  flex: none;
+}
+.sc-job[data-status='completed'] .sc-job-status > .tv-icon {
+  color: var(--t-success);
+}
+.sc-job[data-status='failed'] .sc-job-status {
+  color: var(--t-danger);
+}
+.sc-job-text .tv-progress {
+  display: block;
+  margin-block-start: 3px;
+}
+.sc-job-actions {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: 6px;
+}
+
+/* ---- Settings for the next images ---- */
+
+.sc-panel {
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  gap: 20px;
+  box-sizing: border-box;
+  inline-size: 312px;
+  padding: 20px;
+  overflow-y: auto;
+  background: var(--tv-side);
+}
+.sc-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.sc-field-label {
+  font: 600 13px/18px var(--font-sans);
+}
+.sc-segments {
+  display: flex;
+  padding: 3px;
+  background: var(--tv-well);
+}
+.sc-segment {
+  position: relative;
+  flex: 1 1 auto;
+}
+.sc-segment input {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+.sc-segment span {
+  display: grid;
+  place-items: center;
+  min-block-size: 30px;
+  padding-inline: 8px;
+  color: var(--t-text-muted);
+  font: 500 13px/17px var(--font-sans);
+  text-align: center;
+}
+.sc-segment input:hover + span {
+  color: var(--t-text);
+}
+.sc-segment input:checked + span {
+  background: var(--t-primary);
+  color: var(--t-on-primary);
+}
+.sc-segment input:focus-visible + span {
+  outline: 2px solid var(--t-focus);
+  outline-offset: 1px;
+}
+.sc-width,
+.sc-quality {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font: 400 14px/20px var(--font-sans);
+}
+.sc-width input {
+  inline-size: 110px;
+}
+.sc-quality input {
+  flex: 1;
+  min-inline-size: 0;
+  accent-color: var(--t-primary);
+}
+.sc-quality output {
+  min-inline-size: 3ch;
+  font-variant-numeric: tabular-nums;
+  text-align: end;
+}
+.sc-start {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-block-start: auto;
+}
+.sc-start .tv-btn {
+  justify-content: center;
+  min-block-size: 40px;
+}
+
+/* ---- Before and after ---- */
+
+.sc-compare,
+.sc-compare-wait {
+  inline-size: 100%;
+}
+.sc-compare-wait {
+  display: grid;
+  block-size: 320px;
+  place-items: center;
+}
+.sc-compare {
+  position: relative;
+  max-inline-size: calc(min(68vh, 640px) * var(--ratio));
+  margin-inline: auto;
+  overflow: hidden;
+  background: var(--tv-well);
+}
+.sc-compare img {
+  position: absolute;
+  inset: 0;
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
+}
+.sc-compare-after {
+  clip-path: inset(0 0 0 var(--at));
+}
+.sc-compare-line {
+  position: absolute;
+  inset-block: 0;
+  left: var(--at);
+  inline-size: 2px;
+  margin-inline-start: -1px;
+  background: #fff;
+  box-shadow: 0 0 0 1px rgb(0 0 0 / 35%);
+}
+.sc-compare-tag {
+  position: absolute;
+  top: 10px;
+  padding: 3px 10px;
+  background: rgb(10 10 10 / 72%);
+  color: #fff;
+  font: 500 13px/18px var(--font-sans);
+}
+.sc-compare-tag[data-side='before'] {
+  left: 10px;
+}
+.sc-compare-tag[data-side='after'] {
+  right: 10px;
+}
+.sc-compare-range {
+  position: absolute;
+  inset: 0;
+  inline-size: 100%;
+  block-size: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: ew-resize;
+}
+.sc-compare:focus-within:has(:focus-visible) {
+  outline: 2px solid var(--t-focus);
+  outline-offset: 2px;
+}
+.sc-compare-dialog .sc-segments {
+  margin-inline-end: auto;
+}
+
+.sc-toast-live {
+  position: fixed;
+  inset-block-end: 24px;
+  inset-inline: 0;
+  z-index: 60;
+  display: flex;
+  justify-content: center;
+  pointer-events: none;
+}
+.sc-toast {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  max-inline-size: min(560px, 90vw);
+  padding: 8px 8px 8px 16px;
+  background: var(--tv-raised);
+  pointer-events: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sc-window * {
+    transition: none !important;
+  }
+}
