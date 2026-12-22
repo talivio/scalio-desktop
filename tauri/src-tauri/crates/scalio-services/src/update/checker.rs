@@ -218,7 +218,8 @@ mod tests {
     #[test]
     fn a_newer_manifest_offers_an_installable_update() {
         let status = decide(json!({}));
-        assert!(status.update_available && !status.required && status.can_install && !status.skipped);
+        assert!(status.update_available && !status.required && !status.skipped);
+        assert_eq!(status.can_install, cfg!(windows));
         assert_eq!(status.notes.as_deref(), Some("Bug fixes."));
         let shown = serde_json::to_value(&status).unwrap();
         assert!(shown["canInstall"] == true && shown["downloadUrl"].is_string() && shown["checkFailed"] == false);
@@ -255,7 +256,7 @@ mod tests {
     #[tokio::test]
     async fn a_stable_build_reads_only_the_stable_manifest_with_the_talivio_header() {
         let kit = stable(|_| Reply::json(200, sample(json!({ "version": "99.0.0" }))));
-        assert!(kit.checker.check().await.can_install);
+        assert_eq!(kit.checker.check().await.can_install, cfg!(windows));
         let seen = kit.mock.requests();
         assert_eq!(seen.len(), 1);
         let app = &kit.checker.context.app;

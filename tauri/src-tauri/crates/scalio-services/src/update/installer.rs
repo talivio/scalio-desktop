@@ -450,7 +450,7 @@ mod tests {
     fn can_install_requires_an_address_a_full_checksum_and_a_signature() {
         let kit = kit(|_| Reply::bytes(&[]));
         let s = kit.status();
-        assert!(s.installable());
+        assert_eq!(s.installable(), cfg!(windows), "only Windows installs by itself");
         for bad in [
             UpdateStatus { sha256: None, ..s.clone() },
             UpdateStatus { sha256: Some("abc".into()), ..s.clone() },
