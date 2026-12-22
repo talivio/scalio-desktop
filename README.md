@@ -33,6 +33,11 @@ every link of the chain and really runs the engine once.
 | `src/Scalio.App` | Windows shell: WPF + WebView2 |
 | `src/Scalio.Desktop` | macOS / Linux shell: [Photino.NET](https://www.tryphotino.io) (WKWebView / WebKitGTK) |
 
+## Next version
+
+`tauri/` holds the coming version in Rust, Tauri and React: see
+[docs/tauri-port.md](docs/tauri-port.md). What follows is about the .NET app.
+
 ## Build
 
 `Scalio.Core` builds and tests on any OS: `dotnet test tests/Scalio.Core.Tests`.
