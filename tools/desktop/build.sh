@@ -4,8 +4,9 @@
 #   tools/desktop/build.sh --channel beta|stable [--sign] [--publish]
 #
 # Output: dist/desktop with the packages, release.json and notes.md. TALIVIO_DESKTOP names the shell kit.
-# macOS: SCALIO_MAC_SIGN_IDENTITY (Developer ID) and SCALIO_NOTARY_PROFILE (notarytool keychain profile) are optional;
-# without them the app is signed ad hoc and only opens on this Mac.
+# macOS: SCALIO_MAC_SIGN_IDENTITY (Developer ID) is optional, and with it either SCALIO_NOTARY_PROFILE (notarytool
+# keychain profile) or an App Store Connect API key (~/.appstoreconnect/private_keys/AuthKey_<id>.p8 and issuer_id)
+# notarizes. Without an identity the app is signed ad hoc and only opens on this Mac.
 # --sign makes the kit sign the update manifest, --publish also uploads it. The kit reads the key itself.
 set -euo pipefail
 
@@ -123,18 +124,35 @@ A
     hdiutil convert -quiet "$work/rw.dmg" -format UDZO -imagekey zlib-level=9 -o "$dmg"
 
     if [[ -n "$identity" ]]; then "${codesign[@]}" "$dmg"; fi
+    local notary=() key
+    key="$(ls "$HOME"/.appstoreconnect/private_keys/AuthKey_*.p8 2>/dev/null | head -1 || true)"
     if [[ -n "${SCALIO_NOTARY_PROFILE:-}" ]]; then
-        xcrun notarytool submit "$dmg" --keychain-profile "$SCALIO_NOTARY_PROFILE" --wait
+        notary=(--keychain-profile "$SCALIO_NOTARY_PROFILE")
+    elif [[ -n "$identity" && -n "$key" ]]; then
+        local id="${key##*/AuthKey_}"
+        notary=(--key "$key" --key-id "${id%.p8}" --issuer "$(tr -d '[:space:]' < "$HOME/.appstoreconnect/issuer_id")")
+    fi
+    if ((${#notary[@]})); then
+        xcrun notarytool submit "$dmg" "${notary[@]}" --wait
         xcrun stapler staple "$dmg"
         xcrun stapler staple "$app"
+        spctl -a -t exec -vv "$app"
+    elif ((publish)); then
+        echo 'not notarized: set SCALIO_MAC_SIGN_IDENTITY before --publish' >&2; exit 1
     fi
-    local payload="Scalio_${version}_universal.app.tar.gz" arch
-    tar -czf "$dist/$payload" -C "$work" Scalio.app
+
+    # talivio.com knows x86_64 and aarch64 only: the same universal files go out under both names.
+    local tarball="$work/payload.app.tar.gz" arch base
+    COPYFILE_DISABLE=1 tar --no-mac-metadata --no-xattrs -czf "$tarball" -C "$work" Scalio.app
     targets='['
     for arch in aarch64 x86_64; do
-        targets+="{\"os\":\"macos\",\"arch\":\"$arch\",\"file\":\"$payload\",\"download_file\":\"$(basename "$dmg")\"},"
+        base="Scalio_${version}_${arch}"
+        cp "$dmg" "$dist/$base.dmg"
+        cp "$tarball" "$dist/$base.app.tar.gz"
+        targets+="{\"os\":\"macos\",\"arch\":\"$arch\",\"file\":\"$base.app.tar.gz\",\"download_file\":\"$base.dmg\"},"
     done
     targets="${targets%,}]"
+    rm "$dmg"
 }
 
 fetch() { # url, file, sha256

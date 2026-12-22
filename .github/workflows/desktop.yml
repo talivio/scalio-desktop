@@ -75,7 +75,7 @@ jobs:
       - name: Self-test of the disk image (macOS)
         if: runner.os == 'macOS'
         run: |
-          hdiutil attach -quiet -mountpoint "$RUNNER_TEMP/scalio" dist/desktop/Scalio_*_universal.dmg
+          hdiutil attach -quiet -mountpoint "$RUNNER_TEMP/scalio" dist/desktop/Scalio_*_aarch64.dmg
           "$RUNNER_TEMP/scalio/Scalio.app/Contents/MacOS/Scalio" --selftest
 
       - uses: actions/upload-artifact@v4
