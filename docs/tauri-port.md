@@ -56,3 +56,27 @@ icons into `THIRD-PARTY-LICENSES.txt`, which ships with the app, and fails on a 
   unmodified crates).
 - Fonts: Inter, Outfit, JetBrains Mono, all SIL Open Font License 1.1. Icons: Lucide, ISC.
 - Engine: Real-ESRGAN (BSD-3-Clause), Real-ESRGAN-ncnn-vulkan (MIT), ncnn (BSD-3-Clause); texts in `engine-licenses/`.
+
+## Tried on Windows (0.4.0-beta.1, 23 December 2026)
+
+- Release build, self-test of the packaged program, NSIS setup (44 MB, not Authenticode-signed).
+- Installer tests under a made-up name: clean install, locked file, old Inno install, running app, user data.
+- In the built app, on a real graphics card: a 1001×667 photo to 2002×1334 and 4004×2668 (about 12 s each), a batch of
+  three from a folder, originals byte for byte unchanged, comparison, settings, light and dark theme.
+- The folder went in through the app's own path reader in place of the folder dialog.
+
+Not tried: a real mouse drag of a folder onto the window; removal of a real per-machine 0.3.x install (needs the
+administrator prompt); the update from 0.3.x against a server; macOS and Linux packages.
+
+## Desktop standard, adoption checklist (§13)
+
+| Item | State |
+|---|---|
+| Entry in `apps.json` and the server's `config/desktop.php` | open: in other repositories |
+| NSIS per-user installer | done, tested |
+| Data folders and migration | done, tried on a machine with old data |
+| One version source, channel, About, request header | done |
+| Updater with the embedded public key, mandatory path | built and unit-tested; not run against a live manifest |
+| Build scripts writing `release.json` | `build.ps1` run; `build.sh` never run |
+| Shell: window, menus, settings, theme, 9 languages | done; translations not reviewed by native speakers |
+| First beta published, manifest verified, old→new on a real install | open: not published |
