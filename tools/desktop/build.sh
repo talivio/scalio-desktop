@@ -183,12 +183,15 @@ build_linux() {
         "$tools/appimagetool-1.9.1" ed4ce84f0d9caff66f50bcca6ff6f35aae54ce8135408b3fa33abfc3cb384eb0
     fetch https://github.com/AppImage/type2-runtime/releases/download/20251108/runtime-x86_64 \
         "$tools/type2-runtime-20251108" 2fca8b443c92510f1483a883f60061ad09b46b978b2631c807cd873a47ec260d
-    chmod +x "$tools/appimagetool-1.9.1"
+    # Emulators refuse to start a program that carries the AppImage mark (bytes 8-10 of the header): run a copy without it.
+    cp "$tools/appimagetool-1.9.1" "$work/appimagetool"
+    printf '\0\0\0' | dd of="$work/appimagetool" bs=1 seek=8 conv=notrunc status=none
+    chmod +x "$work/appimagetool"
     cp -R "$stage" "$appdir/usr/lib/scalio"
     cp packaging/linux/AppRun packaging/linux/scalio.desktop "$appdir/"
     chmod 755 "$appdir/AppRun"
     cp src-tauri/icons/icon.png "$appdir/scalio.png"
-    ARCH=x86_64 APPIMAGE_EXTRACT_AND_RUN=1 "$tools/appimagetool-1.9.1" --no-appstream \
+    ARCH=x86_64 APPIMAGE_EXTRACT_AND_RUN=1 "$work/appimagetool" --no-appstream \
         --runtime-file "$tools/type2-runtime-20251108" "$appdir" "$dist/Scalio_${version}_x86_64.AppImage"
     targets="[{\"os\":\"linux\",\"arch\":\"x86_64\",\"file\":\"Scalio_${version}_x86_64.AppImage\",\"download_file\":\"Scalio_${version}_x86_64.deb\"}]"
 }
