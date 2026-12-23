@@ -33,8 +33,9 @@ The version is in `tauri/src-tauri/tauri.conf.json` and nowhere else.
 
 ## From 0.3.x
 
-0.3.x reads `/api/version`, downloads the installer and starts it with `/SILENT /CLOSEAPPLICATIONS /NORESTART`. The new
-installer takes these switches: it waits for the old app, installs, removes the old version and starts the new one.
+0.3.x and older cannot install by themselves: they read `/api/version`, show a notice and open its address in the
+browser, where the site picks the download for that system. The installer also takes the old silent switches
+(`/SILENT /CLOSEAPPLICATIONS /NORESTART`). Either way it installs the new version and removes the old one.
 
 ## Building
 
@@ -66,8 +67,9 @@ icons into `THIRD-PARTY-LICENSES.txt`, which ships with the app, and fails on a 
 - The folder went in through the app's own path reader in place of the folder dialog.
 
 Not tried: a real mouse drag of a folder onto the window; removal of a real per-machine 0.3.x install (needs the
-administrator prompt); the update from 0.3.x against a server; the Linux packages. The macOS package was built, notarized and its
-self-test run on Apple Silicon, natively and under Rosetta; nobody has used its window yet.
+administrator prompt); the update from 0.3.x on a real install; the Linux packages on real graphics hardware. The macOS package was built,
+notarized and its self-test run on Apple Silicon, natively and under Rosetta; nobody has used its window yet. The Linux
+packages were built under emulation and tried in clean Ubuntu 22.04 containers with software Vulkan.
 
 ## Desktop standard, adoption checklist (§13)
 
@@ -78,6 +80,6 @@ self-test run on Apple Silicon, natively and under Rosetta; nobody has used its 
 | Data folders and migration | done, tried on a machine with old data |
 | One version source, channel, About, request header | done |
 | Updater with the embedded public key, mandatory path | built and unit-tested; not run against a live manifest |
-| Build scripts writing `release.json` | `build.ps1` run; `build.sh` run on macOS, never on Linux |
+| Build scripts writing `release.json` | `build.ps1` run; `build.sh` run on macOS and Linux |
 | Shell: window, menus, settings, theme, 9 languages | done; translations not reviewed by native speakers |
-| First beta published, manifest verified, old→new on a real install | 0.4.0-beta.1 published for Windows and macOS, manifests verified; old→new open. Linux: talivio.com takes no .deb or AppImage yet |
+| First beta published, manifest verified, old→new on a real install | 0.4.0-beta.1 published for Windows, macOS and Linux, manifests verified; old→new open |
